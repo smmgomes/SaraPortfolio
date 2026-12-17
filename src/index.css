@@ -49,7 +49,7 @@
 
 @media (max-width: 700px) {
   .hero {
-    padding-bottom: 120px !important;
+    padding-bottom: 40px !important;
   }
   .hero-float {
     margin-top: auto !important;
@@ -57,6 +57,16 @@
   }
   .dot-nav {
     display: none !important;
+  }
+  .tool-strip {
+    padding: 28px 0 0 !important;
+  }
+  .tool {
+    margin-right: 32px !important;
+  }
+  .tool-icon {
+    width: 28px !important;
+    height: 28px !important;
   }
   .content-section {
     padding: 56px 20px !important;
@@ -111,6 +121,14 @@ a {
   }
   50% {
     transform: translateY(-14px);
+  }
+}
+@keyframes scroll-tools {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
   }
 }
 @keyframes fade-in {
@@ -169,6 +187,59 @@ a {
   font-family: var(--displayFont);
   font-size: clamp(2rem, 5vw, 3rem);
   font-weight: 400;
+}
+
+.tool-strip {
+  padding: 36px 0 0;
+  margin-bottom: -40px;
+}
+.tool-window {
+  overflow: hidden;
+  mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+}
+.tool-track {
+  display: flex;
+  width: max-content;
+  padding: 4px 0 40px;
+  list-style: none;
+  animation: scroll-tools 45s linear infinite;
+}
+.tool-strip:hover .tool-track {
+  animation-play-state: paused;
+}
+.tool {
+  position: relative;
+  display: flex;
+  margin-right: 44px;
+}
+.tool-icon {
+  width: 32px;
+  height: 32px;
+  color: var(--navy);
+  transition: transform 0.2s;
+}
+.tool:hover .tool-icon {
+  transform: scale(1.15);
+}
+.tool-name {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--navy);
+  background: var(--white);
+  padding: 2px 10px;
+  border-radius: 999px;
+  box-shadow: 0 2px 8px rgba(38, 47, 92, 0.15);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s;
+}
+.tool:hover .tool-name {
+  opacity: 1;
 }
 
 .dot-nav {

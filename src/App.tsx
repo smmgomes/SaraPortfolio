@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Entry } from "./components/Entry";
 import { MemeModal } from "./components/MemeModal";
 import { Hero } from "./components/Hero";
+import { ToolStrip } from "./components/ToolStrip";
 import { DotNav } from "./components/DotNav";
 import type { NavSection } from "./components/DotNav";
 import { experiences, activities, projects } from "./data/portfolioData";
@@ -87,6 +88,7 @@ function App() {
     <>
       <DotNav sections={sections} />
       <Hero />
+      <ToolStrip />
 
       <main>
         <EntrySection id="projects" title="Projects" items={projects} />
