@@ -12,7 +12,6 @@
   --yellow: #ffd98a;
   --yellowDark: #946a12;
   --mint: #a0dccd;
-  --coral: #f7a99a;
   --bodyFont: spaceMono, monospace;
   --displayFont: monofett, spaceMono, monospace;
 }
@@ -359,11 +358,6 @@ a {
   gap: 8px;
   text-decoration: none;
   font-size: 1.05rem;
-  border-bottom: 2px solid transparent;
-  transition: border-color 0.2s;
-}
-.contact-links a:hover {
-  border-bottom-color: var(--coral);
 }
 .contact-links svg {
   font-size: 1.2em;
