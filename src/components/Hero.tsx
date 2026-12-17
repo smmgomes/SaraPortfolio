@@ -11,7 +11,7 @@ export function Hero() {
           <ellipse cx="266" cy="118" rx="52" ry="65" fill="#F7A99A" />
           <rect x="66" y="274" width="187" height="118" rx="12" fill="#F4F5FB" />
           <rect x="79" y="286" width="162" height="94" rx="4" fill="#262F5C" />
-          <text x="160" y="345" textAnchor="middle" className="laptop-text">&lt;hi!&gt;</text>
+          <text x="160" y="345" textAnchor="middle" className="laptop-text">hi!</text>
           <polygon points="42,392 278,392 264,412 56,412" fill="#DFE3F4" />
         </svg>
       </div>
@@ -34,7 +34,7 @@ export function Hero() {
         </g>
       </svg>
 
-      <h1 className="hero-title">Hi! I am Sara</h1>
+      <h1 className="hero-title">I am Sara</h1>
     </section>
   );
 }
