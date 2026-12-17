@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import type { ReactNode } from "react";
 
 export type CardItem = {
   id: string;
@@ -13,11 +13,11 @@ export type CardItem = {
 
 export const experiences: CardItem[] = [
   {
-    id: 'exp-1',
-    filename: 'Automation_Developer.md',
-    title: 'Automation Developer',
-    company: 'Registrarial Support Services (TMU)',
-    skills: 'Google Apps Script, JavaScript, Workflow Automation, QA',
+    id: "exp-1",
+    filename: "Automation_Developer.md",
+    title: "Automation Developer",
+    company: "Registrarial Support Services (TMU)",
+    skills: "Google Apps Script, JavaScript, Workflow Automation, QA",
     fullDesc: (
       <div className="project-description">
         <p>
@@ -30,11 +30,11 @@ export const experiences: CardItem[] = [
     ),
   },
   {
-    id: 'exp-2',
-    filename: 'Data_Visualization_Developer.md',
-    title: 'Data Visualization Developer',
-    company: 'DoneMaker via Riipen',
-    skills: 'React, TypeScript, SQL, Supabase, Data Visualization, Dashboard Design, UI/UX, JavaScript, REST APIs',
+    id: "exp-2",
+    filename: "Data_Visualization_Developer.md",
+    title: "Data Visualization Developer",
+    company: "DoneMaker via Riipen",
+    skills: "React, TypeScript, SQL, Supabase, Data Visualization, Dashboard Design, UI/UX, JavaScript, REST APIs",
     fullDesc: (
       <div className="project-description">
         <p>
@@ -66,11 +66,11 @@ export const experiences: CardItem[] = [
     ),
   },
   {
-    id: 'exp-3',
-    filename: 'Media_Graphics_Assistant.md',
-    title: 'Media and Graphics Assistant',
-    company: 'Student Life & Learning Support (TMU)',
-    skills: 'Social Media Analytics, Graphic Design, Marketing, Video Editing',
+    id: "exp-3",
+    filename: "Media_Graphics_Assistant.md",
+    title: "Media and Graphics Assistant",
+    company: "Student Life & Learning Support (TMU)",
+    skills: "Social Media Analytics, Graphic Design, Marketing, Video Editing",
     fullDesc: (
       <div className="project-description">
         <p>
@@ -86,11 +86,11 @@ export const experiences: CardItem[] = [
 
 export const activities: CardItem[] = [
   {
-    id: 'act-3',
-    filename: 'Student_Support_Specialist.md',
-    title: 'Student Support Specialist',
-    company: 'Student Life & Learning Support (TMU)',
-    skills: 'Google Suite, Portal Management Systems, Administration, Customer Service',
+    id: "act-3",
+    filename: "Student_Support_Specialist.md",
+    title: "Student Support Specialist",
+    company: "Student Life & Learning Support (TMU)",
+    skills: "Google Suite, Portal Management Systems, Administration, Customer Service",
     fullDesc: (
       <div className="project-description">
         <p>
@@ -103,11 +103,11 @@ export const activities: CardItem[] = [
     ),
   },
   {
-    id: 'act-1',
-    filename: 'PACS_Event_Lead.md',
-    title: 'Event Lead',
-    company: 'Practical Applications of Computer Science (PACS) TMU',
-    skills: 'HTML, CSS, Event Planning, Social Media Campaigns, Team Leadership',
+    id: "act-1",
+    filename: "PACS_Event_Lead.md",
+    title: "Event Lead",
+    company: "Practical Applications of Computer Science (PACS) TMU",
+    skills: "HTML, CSS, Event Planning, Social Media Campaigns, Team Leadership",
     fullDesc: (
       <div className="project-description">
         <p>
@@ -120,11 +120,11 @@ export const activities: CardItem[] = [
     ),
   },
   {
-    id: 'act-2',
-    filename: 'WiM_Event_Associate.md',
-    title: 'Event Associate',
-    company: 'Women in Math (WiM) TMU',
-    skills: 'Event Logistics, Social Media Strategy, Communication',
+    id: "act-2",
+    filename: "WiM_Event_Associate.md",
+    title: "Event Associate",
+    company: "Women in Math (WiM) TMU",
+    skills: "Event Logistics, Social Media Strategy, Communication",
     fullDesc: (
       <div className="project-description">
         <p>
@@ -140,12 +140,12 @@ export const activities: CardItem[] = [
 
 export const projects: CardItem[] = [
   {
-    id: 'proj-1',
-    filename: 'Automated_IG_ETL.py',
-    title: 'Automated Instagram Analytics ETL Pipeline',
+    id: "proj-1",
+    filename: "Automated_IG_ETL.py",
+    title: "Automated Instagram Analytics ETL Pipeline",
     skills: <><span className="highlight-blue">Python</span>, REST API, <span className="highlight-green">Flask</span>, Cloud Platform, Apps Script</>,
-    shortDesc: 'Automated ETL pipeline for Instagram performance data using Python and Flask.',
-    link: 'https://github.com/smmgomes/metrics-automation',
+    shortDesc: "Automated ETL pipeline for Instagram performance data using Python and Flask.",
+    link: "https://github.com/smmgomes/metrics-automation",
     fullDesc: (
       <div className="project-description">
         <p>
@@ -169,12 +169,12 @@ export const projects: CardItem[] = [
     ),
   },
   {
-    id: 'proj-2',
-    filename: 'Responsive_Weather_App.html',
-    title: 'Responsive Weather Web-App',
+    id: "proj-2",
+    filename: "Responsive_Weather_App.html",
+    title: "Responsive Weather Web-App",
     skills: <><span className="highlight-blue">HTML, CSS, JavaScript</span>, REST API, Netlify</>,
-    shortDesc: 'Responsive multi-page weather web application using HTML, CSS, and JS.',
-    link: 'https://github.com/smmgomes/WeatherApplication',
+    shortDesc: "Responsive multi-page weather web application using HTML, CSS, and JS.",
+    link: "https://github.com/smmgomes/WeatherApplication",
     fullDesc: (
       <div className="project-description">
         <p>
