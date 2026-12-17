@@ -51,10 +51,6 @@
   .hero {
     padding-bottom: 40px !important;
   }
-  .hero-float {
-    margin-top: auto !important;
-    margin-bottom: auto !important;
-  }
   .dot-nav {
     display: none !important;
   }
@@ -128,7 +124,7 @@ a {
     transform: translateX(0);
   }
   to {
-    transform: translateX(-50%);
+    transform: translateX(-25%);
   }
 }
 @keyframes fade-in {
@@ -149,9 +145,11 @@ a {
   background: linear-gradient(to bottom, var(--skyTop) 0%, var(--skyMid) 60%, var(--skyDusk) 88%);
   display: flex;
   justify-content: center;
+  padding-bottom: 170px;
 }
 .hero-float {
-  margin-top: clamp(40px, 10vh, 84px);
+  margin-top: auto;
+  margin-bottom: auto;
   width: min(320px, 70vw);
   animation: float 6s ease-in-out infinite;
 }

@@ -33,7 +33,7 @@ const tools: { name: string; logo?: string; icon?: IconType }[] = [
 
 export function ToolStrip() {
   const toolItems = [];
-  for (let round = 0; round < 2; round++) {
+  for (let round = 0; round < 4; round++) {
     for (const tool of tools) {
       let toolLogo = <img src={tool.logo} alt="" className="tool-icon" />;
       if (tool.icon) {
@@ -42,7 +42,7 @@ export function ToolStrip() {
       }
 
       toolItems.push(
-        <li key={`${round}-${tool.name}`} className="tool" aria-hidden={round === 1}>
+        <li key={`${round}-${tool.name}`} className="tool" aria-hidden={round > 0}>
           {toolLogo}
           <span className="tool-name">{tool.name}</span>
         </li>
