@@ -9,6 +9,15 @@ export function Entry(props: CardItem) {
     setIsOpen(!isOpen);
   }
 
+  let companyName = <>{props.company}</>;
+  if (props.companyLink) {
+    companyName = (
+      <a href={props.companyLink} target="_blank" rel="noopener noreferrer" className="company-link">
+        {props.company}
+      </a>
+    );
+  }
+
   let entryClass = "entry";
   if (isOpen) {
     entryClass += " open";
@@ -46,7 +55,7 @@ export function Entry(props: CardItem) {
           </a>
         )}
       </div>
-      {props.company && <p className="entry-company">{props.company}</p>}
+      {props.company && <p className="entry-company">{companyName}</p>}
       {props.skills && <p className="entry-skills">{props.skills}</p>}
       {props.shortDesc && !isOpen && <p className="entry-short">{props.shortDesc}</p>}
 

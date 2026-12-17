@@ -5,6 +5,7 @@ export type CardItem = {
   filename: string;
   title: string;
   company?: string;
+  companyLink?: string;
   skills?: ReactNode;
   shortDesc?: ReactNode;
   fullDesc: ReactNode;
@@ -70,6 +71,7 @@ export const experiences: CardItem[] = [
     filename: "Media_Graphics_Assistant.md",
     title: "Media and Graphics Assistant",
     company: "Student Life & Learning Support (TMU)",
+    companyLink: "https://www.torontomu.ca/student-life-and-learning/learning-support/",
     skills: "Social Media Analytics, Graphic Design, Marketing, Video Editing",
     fullDesc: (
       <div className="project-description">
@@ -90,6 +92,7 @@ export const activities: CardItem[] = [
     filename: "Student_Support_Specialist.md",
     title: "Student Support Specialist",
     company: "Student Life & Learning Support (TMU)",
+    companyLink: "https://www.torontomu.ca/student-life-and-learning/learning-support/",
     skills: "Google Suite, Portal Management Systems, Administration, Customer Service",
     fullDesc: (
       <div className="project-description">
@@ -107,6 +110,7 @@ export const activities: CardItem[] = [
     filename: "PACS_Event_Lead.md",
     title: "Event Lead",
     company: "Practical Applications of Computer Science (PACS) TMU",
+    companyLink: "https://www.instagram.com/pacs_tmu/",
     skills: "HTML, CSS, Event Planning, Social Media Campaigns, Team Leadership",
     fullDesc: (
       <div className="project-description">

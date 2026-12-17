@@ -315,6 +315,12 @@ a {
   color: var(--navySoft);
   font-weight: 700;
 }
+.company-link {
+  text-decoration: none;
+}
+.company-link:hover {
+  color: var(--navy);
+}
 .entry-skills {
   margin-top: 4px;
   font-size: 0.85rem;
