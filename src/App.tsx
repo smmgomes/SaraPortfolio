@@ -89,6 +89,14 @@ function App() {
       <DotNav sections={sections} />
       <Hero />
       <ToolStrip />
+      <p className="intro">
+        CS student at{" "}
+        <a href="https://www.torontomu.ca/" target="_blank" rel="noopener noreferrer" className="intro-link">
+          TMU
+        </a>
+        , currently exploring automation, data engineering, analytics, and ML
+        <span className="intro-small">, and whatever else catches my curiosity.</span>
+      </p>
 
       <main>
         <EntrySection id="projects" title="Projects" items={projects} />

@@ -49,10 +49,18 @@
 
 @media (max-width: 700px) {
   .hero {
+    height: clamp(600px, 85svh, 760px) !important;
     padding-bottom: 40px !important;
+  }
+  .hero-float {
+    width: 82vw !important;
   }
   .dot-nav {
     display: none !important;
+  }
+  .intro {
+    font-size: 1.25rem !important;
+    padding: 71px 20px 0 !important;
   }
   .tool-strip {
     padding: 28px 0 0 !important;
@@ -145,12 +153,12 @@ a {
   background: linear-gradient(to bottom, var(--skyTop) 0%, var(--skyMid) 60%, var(--skyDusk) 88%);
   display: flex;
   justify-content: center;
-  padding-bottom: 170px;
+  padding-bottom: 110px;
 }
 .hero-float {
   margin-top: auto;
   margin-bottom: auto;
-  width: min(320px, 70vw);
+  width: min(360px, 70vw);
   animation: float 6s ease-in-out infinite;
 }
 .balloon-laptop {
@@ -185,6 +193,25 @@ a {
   font-family: var(--displayFont);
   font-size: clamp(2rem, 5vw, 3rem);
   font-weight: 400;
+}
+
+.intro {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 90px 24px 0;
+  text-align: center;
+  font-size: 1.5rem;
+  line-height: 1.5;
+  color: var(--navy);
+}
+.intro-small {
+  font-size: 0.5em;
+}
+.intro-link {
+  text-decoration: none;
+}
+.intro-link:hover {
+  color: var(--skyMid);
 }
 
 .tool-strip {
