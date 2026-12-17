@@ -143,7 +143,7 @@ export const projects: CardItem[] = [
     id: "proj-1",
     filename: "Automated_IG_ETL.py",
     title: "Automated Instagram Analytics ETL Pipeline",
-    skills: <><span className="highlight-blue">Python</span>, REST API, <span className="highlight-green">Flask</span>, Cloud Platform, Apps Script</>,
+    skills: "Python, REST API, Flask, Cloud Platform, Apps Script",
     shortDesc: "Automated ETL pipeline for Instagram performance data using Python and Flask.",
     link: "https://github.com/smmgomes/metrics-automation",
     fullDesc: (
@@ -172,7 +172,7 @@ export const projects: CardItem[] = [
     id: "proj-2",
     filename: "Responsive_Weather_App.html",
     title: "Responsive Weather Web-App",
-    skills: <><span className="highlight-blue">HTML, CSS, JavaScript</span>, REST API, Netlify</>,
+    skills: "HTML, CSS, JavaScript, REST API, Netlify",
     shortDesc: "Responsive multi-page weather web application using HTML, CSS, and JS.",
     link: "https://github.com/smmgomes/WeatherApplication",
     fullDesc: (

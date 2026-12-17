@@ -10,6 +10,7 @@
   --white: #ffffff;
   --line: #dde1f0;
   --yellow: #ffd98a;
+  --yellowDark: #946a12;
   --mint: #a0dccd;
   --coral: #f7a99a;
   --bodyFont: spaceMono, monospace;
@@ -48,6 +49,13 @@
 }
 
 @media (max-width: 700px) {
+  .hero {
+    padding-bottom: 120px !important;
+  }
+  .hero-float {
+    margin-top: auto !important;
+    margin-bottom: auto !important;
+  }
   .dot-nav {
     display: none !important;
   }
@@ -311,7 +319,7 @@ a {
 .entry-skills {
   margin-top: 4px;
   font-size: 0.85rem;
-  color: var(--navySoft);
+  color: var(--yellowDark);
 }
 .entry-short {
   margin-top: 8px;
@@ -329,27 +337,11 @@ a {
   margin-bottom: 2px;
 }
 
-.highlight-purple,
-.highlight-blue,
-.highlight-green {
+.highlight-purple {
   font-weight: 700;
   padding: 0 4px;
   border-radius: 4px;
-}
-.highlight-purple {
   background: #e6e8f7;
-}
-.highlight-blue {
-  background: #dff1ec;
-}
-.highlight-green {
-  background: #ffefcc;
-}
-.entry-skills .highlight-purple,
-.entry-skills .highlight-blue,
-.entry-skills .highlight-green {
-  background: none;
-  padding: 0;
 }
 
 .contact {
