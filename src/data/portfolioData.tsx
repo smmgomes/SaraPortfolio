@@ -18,6 +18,7 @@ export const experiences: CardItem[] = [
     filename: "Automation_Developer.md",
     title: "Automation Developer",
     company: "Registrarial Support Services (TMU)",
+    companyLink: "https://www.torontomu.ca/registrar/",
     skills: "Google Apps Script, JavaScript, Workflow Automation, QA",
     fullDesc: (
       <div className="project-description">
